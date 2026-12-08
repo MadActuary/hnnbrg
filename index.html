@@ -1,45 +1,208 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="da" data-lang="da">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="description" content="Personal website for Lasse Henneberg, Actuary in Copenhagen." />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Lasse Henneberg | Actuary in Copenhagen</title>
-  <link rel="icon" type="images/png" sizes="32x32" href="images/henneberg-shield-tab.png">
-  <link rel="stylesheet" href="css/styles.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lasse Henneberg · Aktuar i København</title>
+  <meta name="description" content="Lasse Henneberg er aktuar hos AP Pension. Datadrevne beslutninger. Gennemsigtige løsninger. Hensættelser, lønsomhed og anbefalinger til ledelsen.">
+  <meta name="theme-color" content="#12203b">
+  <link rel="canonical" href="https://hnnbrg.dk/">
+  <link rel="icon" type="image/png" sizes="48x48" href="images/favicon.png">
+  <link rel="apple-touch-icon" href="images/henneberg-crest.jpg">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Lasse Henneberg · Aktuar i København">
+  <meta property="og:description" content="Lasse Henneberg er aktuar hos AP Pension. Datadrevne beslutninger. Gennemsigtige løsninger. Hensættelser, lønsomhed og anbefalinger til ledelsen.">
+  <meta property="og:url" content="https://hnnbrg.dk/">
+  <meta property="og:image" content="https://hnnbrg.dk/images/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Lasse Henneberg","jobTitle":"Aktuar","url":"https://hnnbrg.dk/","email":"mailto:lasse@hnnbrg.dk","image":"https://hnnbrg.dk/images/lasse-henneberg.webp","worksFor":{"@type":"Organization","name":"AP Pension"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Københavns Universitet"},"address":{"@type":"PostalAddress","addressLocality":"København","addressCountry":"DK"},"sameAs":["https://www.linkedin.com/in/lasse-henneberg/"]}
+  </script>
 </head>
 <body>
-  <!-- Header Section -->
-  <header class="header-section">
-    <div class="hero-content">
-      <h1 class="main-title">Lasse Henneberg</h1>
-      <p class="subtitle">Actuary in Copenhagen</p>
+<a class="skip" href="#main" data-i18n="skip">Spring til indhold</a>
+
+<header class="hdr" id="hdr">
+  <div class="wrap hdr-in">
+    <a class="brand" href="#top" aria-label="Lasse Henneberg – til toppen">
+      <span class="mono" aria-hidden="true">LH</span><span class="brand-name">Lasse Henneberg</span>
+    </a>
+    <nav class="nav" aria-label="Hovedmenu" data-i18n-attr="aria-label:nav.label">
+      <a href="#profil" data-i18n="nav.profil">Profil</a>
+      <a href="#erfaring" data-i18n="nav.erfaring">Erfaring</a>
+      <a href="#kompetencer" data-i18n="nav.kompetencer">Kompetencer</a>
+      <a href="#uddannelse" data-i18n="nav.uddannelse">Uddannelse</a>
+      <a href="#kontakt" data-i18n="nav.kontakt">Kontakt</a>
+    </nav>
+    <div class="acts">
+      <div class="lang" role="group" aria-label="Sprog / Language">
+        <button type="button" data-set-lang="da" aria-pressed="true" title="Dansk">DA</button>
+        <button type="button" data-set-lang="en" aria-pressed="false" title="English">EN</button>
+      </div>
+      <a class="cv-btn" href="cv/Lasse-Henneberg-CV.pdf" download data-cv aria-label="Hent CV (PDF)" data-i18n-attr="aria-label:cv.long">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></svg><span>CV</span>
+      </a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Åbn menu"><span></span><span></span></button>
     </div>
-  </header>
+  </div>
+  <div class="progress" aria-hidden="true"><i></i></div>
+  <nav class="mnav" id="mnav" aria-label="Mobilmenu" hidden>
+    <a href="#profil" data-i18n="nav.profil">Profil</a>
+    <a href="#erfaring" data-i18n="nav.erfaring">Erfaring</a>
+    <a href="#kompetencer" data-i18n="nav.kompetencer">Kompetencer</a>
+    <a href="#uddannelse" data-i18n="nav.uddannelse">Uddannelse</a>
+    <a href="#kontakt" data-i18n="nav.kontakt">Kontakt</a>
+  </nav>
+</header>
 
-  <!-- About Section -->
-  <section class="about-section" id="about">
-    <h2>About Me</h2>
-    <p>
-      Hello, I’m Lasse Henneberg — an actuary based in Copenhagen with four years of experience in actuarial science. I began my career working three years in health insurance modelling at Danica. Today, I work at AP Pension, focusing on the Loyalty Program and commercial analysis. In my daily work I use git, R, and SQL.
-    </p>
-    <p>
-      I hold an MSc in Actuarial Science from the University of Copenhagen, supplemented by an advanced fixed income course. My key strengths include statistical modeling and clear business communication. I have recently co-authored an <strong><a class="professional-link" href="https://onlinelibrary.wiley.com/doi/full/10.1002/hsr2.2278" target="_blank" rel="noopener noreferrer" title="View the peer-reviewed article published in a leading academic journal">article</a></strong> with my wife.
-    </p>
+<main id="main">
+  <!-- ============ HERO ============ -->
+  <section class="hero navy" id="top">
+    <div class="wrap hero-grid">
+      <div class="hero-txt">
+        <p class="eyebrow on-navy" data-i18n="hero.eyebrow">Aktuar · København</p>
+        <h1>Lasse Henneberg</h1>
+        <p class="claim" data-i18n="hero.claim">Datadrevne beslutninger. Gennemsigtige løsninger.</p>
+        <ul class="facts">
+          <li data-i18n="hero.f1">Aktuar hos AP Pension siden 2024</li>
+          <li data-i18n="hero.f2">Tidligere aktuar hos Danica Pension</li>
+          <li data-i18n="hero.f3">MSc i forsikringsmatematik fra Københavns Universitet</li>
+        </ul>
+      </div>
+
+      <div class="play">
+        <button type="button" class="board" id="board" aria-label="Simulation af et empirisk gennemsnit: bevæg markøren fra venstre mod højre for at trække flere tal, klik for at se det sande gennemsnit, klik igen for at starte forfra" data-i18n-attr="aria-label:board.label">
+          <canvas aria-hidden="true"></canvas>
+        </button>
+      </div>
+    </div>
   </section>
 
-  <!-- Contact Section -->
-  <section class="contact-section" id="contact">
-    <h2>Contact</h2>
-    <p>
-      Feel free to reach out via email: 
-      <strong><a href="mailto:lasse@hnnbrg.dk">lasse@hnnbrg.dk</a></strong>
-    </p>
+  <!-- ============ PROFILE ============ -->
+  <section class="sec" id="profil">
+    <div class="wrap profile">
+      <img class="portrait" src="images/lasse-henneberg.webp" width="850" height="850" alt="Portræt af Lasse Henneberg" data-i18n-attr="alt:profile.alt">
+      <div>
+        <p class="eyebrow" data-i18n="nav.profil">Profil</p>
+        <p class="statement" id="statement" data-i18n="profile.statement">Alsidig aktuar med interesse for <em>forretningsudvikling og projektstyring.</em></p>
+        <div class="profile-cols" data-reveal>
+          <p data-i18n="profile.p1">Gennem min karriere har jeg arbejdet med risiko, lønsomhed og hensættelser inden for både markedsrente og syge- og ulykkesforsikring. Jeg kombinerer et solidt matematisk fundament med praktisk erfaring i SQL, R og SAS.</p>
+          <p data-i18n="profile.p2">Jeg lægger vægt på, at analyser er reproducerbare, veldokumenterede og forståelige for dem, der skal bruge dem – fra kolleger i fagmiljøet til direktion og bestyrelse.</p>
+        </div>
+      </div>
+    </div>
   </section>
 
-  <!-- Footer -->
-  <footer class="footer-section">
-    <p>&copy; 2025 Lasse Henneberg</p>
-  </footer>
+  <!-- ============ EXPERIENCE ============ -->
+  <section class="sec" id="erfaring">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <p class="eyebrow" data-i18n="nav.erfaring">Erfaring</p>
+      </div>
+      <ol class="tl">
+        <li class="tl-item">
+          <p class="tl-when" data-i18n="exp.ap.when">2024 – nu</p>
+          <div class="entry" data-reveal>
+            <h3>AP Pension</h3>
+            <p class="role"><span data-i18n="role.actuary">Aktuar</span></p>
+            <ul class="bul">
+              <li data-i18n="exp.ap.1">Særlige bonushensættelser, egenkapitaltilskud og Thielenote for markedsrente.</li>
+              <li data-i18n="exp.ap.2">Dataudtræk og analyser i SQL og R med versionsstyring i Git.</li>
+              <li data-i18n="exp.ap.3">Forretningsudvikling og salgsstyring – herunder formidling af resultater og anbefalinger til direktion og bestyrelse.</li>
+            </ul>
+          </div>
+        </li>
+        <li class="tl-item">
+          <p class="tl-when">2021 – 2024</p>
+          <div class="entry" data-reveal>
+            <h3>Danica Pension</h3>
+            <p class="role"><span data-i18n="role.actuary">Aktuar</span></p>
+            <ul class="bul">
+              <li data-i18n="exp.da.1">Lønsomhedsberegninger og ad hoc-analyser til ekstern kommunikation.</li>
+              <li data-i18n="exp.da.2">Drift og udvikling af modeller til beregning af hensættelser for syge- og ulykkesforsikring (SAS).</li>
+              <li data-i18n="exp.da.3">Stressscenarier til Solvens II.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section class="sec alt" id="kompetencer">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <p class="eyebrow" data-i18n="nav.kompetencer">Kompetencer</p>
+      </div>
+      <dl class="kv">
+        <div data-reveal><dt data-i18n="sk.act.h">Aktuarfaglighed</dt><dd data-i18n="sk.act.p">Hensættelser, bonus og egenkapitaltilskud, lønsomhedsberegninger og stressscenarier til Solvens II – inden for markedsrente samt syge- og ulykkesforsikring.</dd></div>
+        <div data-reveal><dt data-i18n="sk.data.h">Databehandling</dt><dd data-i18n="sk.data.p">Validering og kvalitetssikring af data samt håndtering af ufuldstændige data og data af lav kvalitet.</dd></div>
+        <div data-reveal><dt data-i18n="sk.stat.h">Statistik og modellering</dt><dd data-i18n="sk.stat.p">Generaliserede lineære modeller (GLM), modeltilpasning og -validering samt prædiktion.</dd></div>
+        <div data-reveal><dt data-i18n="sk.com.h">Formidling</dt><dd data-i18n="sk.com.p">Klare konklusioner og anbefalinger til kolleger, direktion og bestyrelse.</dd></div>
+        <div data-reveal><dt data-i18n="sk.tools.h">Værktøjer</dt><dd>SQL, R, SAS, Excel, VBA og Git</dd></div>
+        <div data-reveal><dt data-i18n="sk.lang.h">Sprog</dt><dd data-i18n="sk.lang.p">Dansk (modersmål) og engelsk (professionelt niveau)</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ============ EDUCATION ============ -->
+  <section class="sec" id="uddannelse">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <p class="eyebrow" data-i18n="nav.uddannelse">Uddannelse</p>
+      </div>
+      <ol class="tl tl-edu">
+        <li class="tl-item">
+          <p class="tl-when">2025</p>
+          <div class="entry" data-reveal><h3 data-i18n="ed.daf">Statistiske metoder for tab af erhvervsevne</h3><p class="role"><span data-i18n="org.daf">Den Danske Aktuarforening</span> · <span data-i18n="ed.course">kursus</span></p></div>
+        </li>
+        <li class="tl-item">
+          <p class="tl-when">2024</p>
+          <div class="entry" data-reveal>
+            <h3><i>Inconsistent decision making in dental caries diagnosis and treatment: A case-based questionnaire survey</i></h3>
+            <p class="role"><span data-i18n="ed.pub.label">Fagfællebedømt artikel i</span> <i>Health Science Reports</i> · <span data-i18n="ed.pub.p">medforfatter, publiceret under navnet Lasse Christensen</span></p>
+            <a class="txt-link" href="https://onlinelibrary.wiley.com/doi/full/10.1002/hsr2.2278" target="_blank" rel="noopener"><span data-i18n="ed.pub.cta">Læs artiklen</span> ↗</a>
+          </div>
+        </li>
+        <li class="tl-item">
+          <p class="tl-when">2021 – 2022</p>
+          <div class="entry" data-reveal><h3>Advanced Fixed Income and Derivatives (5 ECTS)</h3><p class="role">Copenhagen Business School · <span data-i18n="ed.course">kursus</span></p></div>
+        </li>
+        <li class="tl-item">
+          <p class="tl-when">2018 – 2021</p>
+          <div class="entry" data-reveal><h3 data-i18n="ed.msc">Kandidat i forsikringsmatematik (MSc)</h3><p class="role" data-i18n="org.ku">Københavns Universitet</p></div>
+        </li>
+        <li class="tl-item">
+          <p class="tl-when">2015 – 2018</p>
+          <div class="entry" data-reveal><h3 data-i18n="ed.bsc">Bachelor i forsikringsmatematik (BSc)</h3><p class="role" data-i18n="org.ku">Københavns Universitet</p></div>
+        </li>
+      </ol>
+    </div>
+  </section>
+</main>
+
+<footer class="ftr" id="kontakt">
+  <div class="wrap">
+    <p class="eyebrow" data-i18n="nav.kontakt">Kontakt</p>
+    <ul class="contact">
+      <li><span class="k" data-i18n="ct.mail">E-mail</span>
+        <span class="v"><a href="mailto:lasse@hnnbrg.dk">lasse@hnnbrg.dk</a>
+        <button type="button" class="copy" id="copy" data-i18n="ct.copy">Kopiér</button></span></li>
+      <li><span class="k">LinkedIn</span><span class="v"><a href="https://www.linkedin.com/in/lasse-henneberg/" target="_blank" rel="noopener">in/lasse-henneberg ↗</a></span></li>
+      <li><span class="k">CV</span><span class="v"><a href="cv/Lasse-Henneberg-CV.pdf" download data-cv data-i18n="cv.pdf">Hent som PDF ↓</a></span></li>
+    </ul>
+    <div class="ftr-bot">
+      <img src="images/henneberg-crest.jpg" width="512" height="505" alt="" class="crest">
+      <p>© <span id="year">2026</span> Lasse Henneberg · <span data-i18n="ftr.role">Aktuar i København</span></p>
+      <a href="#top" class="totop" data-i18n="ftr.top">Til toppen ↑</a>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="js/main.js" defer></script>
 </body>
 </html>
